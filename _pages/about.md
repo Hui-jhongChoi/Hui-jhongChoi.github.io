@@ -39,10 +39,14 @@ redirect_from:
     <span class="paper-title">Model Disagreement and Factor Momentum</span><br>
     <div class="paper-links">
       <button type="button" class="paper-btn" data-abstract="abs-disagreement" aria-expanded="false">Abstract</button>
+      <button type="button" class="paper-btn" data-abstract="pres-disagreement" aria-expanded="false">Presentations</button>
       <span class="paper-note">Draft coming soon</span>
     </div>
     <div class="abstract" id="abs-disagreement" hidden>
       I study whether disagreement about which characteristics are priced explains factor momentum. In a model where investors hold dogmatic and differing views about the characteristic through which a common factor affects payoffs, equilibrium prices underreact to the true factor loading. Greater disagreement then raises factor return autocorrelation, factor volatility, and time series factor momentum up to a threshold. I construct two novel measures of model disagreement for 152 characteristics, one from I/B/E/S analyst price targets and one from 13F institutional holdings. Both measures are positively related to all three model quantities in Fama–MacBeth predictive regressions. Disagreement predicts both the short-term and the longer-term timing component of factor momentum. Taken together, the results imply that disagreement may drive factor momentum.
+    </div>
+    <div class="abstract" id="pres-disagreement" hidden>
+      Eastern FA (2027)
     </div>
   </div>
 
